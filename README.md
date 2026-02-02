@@ -53,7 +53,7 @@ Algunos de los desafíos técnicos que he resuelto recientemente:
 ---
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/francisco-torres-roiger-8567b1186/" target="_blank">
+  <a href="https://www.linkedin.com/in/francisco-torres-roiger/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Conectar-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
   </a>
 </div>
