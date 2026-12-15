@@ -1,6 +1,6 @@
 # Hola, soy Francisco Torres Roiger 👋
 
-### 👨‍💻 Full Stack Developer | Backend Specialist | Python & .NET
+### 👨‍💻 Full Stack Developer & IA Engineer | Backend Specialist | Python & .NET
 ¡Bienvenido a mi perfil! Soy **Tecnico Programador** de la UTN FRC con sólida experiencia en el desarrollo de soluciones escalables. Me especializo en la **digitalización de procesos**, diseño de **APIs RESTful** y optimización de bases de datos.
 
 - 🔭 Actualmente trabajo como **Full Stack Developer en Ignis Solutions**, desarrollando sistemas con **ASP.NET Core y Angular**.
